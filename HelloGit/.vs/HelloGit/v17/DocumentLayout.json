@@ -1,12 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\MyProject\\Console\\HelloGit\\HelloGit\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{BDE7AD7D-E4CD-45D0-96EA-88C05B8E2E5D}|HelloGit\\HelloGit.csproj|d:\\myproject\\console\\hellogit\\hellogit\\hellogit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDE7AD7D-E4CD-45D0-96EA-88C05B8E2E5D}|HelloGit\\HelloGit.csproj|solutionrelative:hellogit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -14,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,19 +30,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\MyProject\\Console\\HelloGit\\HelloGit\\HelloGit\\Program.cs",
-              "RelativeDocumentMoniker": "HelloGit\\Program.cs",
-              "ToolTip": "D:\\MyProject\\Console\\HelloGit\\HelloGit\\HelloGit\\Program.cs",
-              "RelativeToolTip": "HelloGit\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T05:02:05.736Z",
-              "EditorCaption": ""
             }
           ]
         }
